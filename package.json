@@ -1,0 +1,23 @@
+{
+    "name": "dockerfile-gentle-learning-app",
+    "version": "1.0.0",
+    "private": true,
+    "scripts": {
+        "dev": "next dev",
+        "build": "next build",
+        "start": "next start"
+    },
+    "dependencies": {
+        "lucide-react": "^1.16.0",
+        "next": "^16.2.6",
+        "react": "^19.2.6",
+        "react-dom": "^19.2.6"
+    },
+    "devDependencies": {
+        "autoprefixer": "^10.4.19",
+        "eslint": "^9.39.4",
+        "eslint-config-next": "^16.2.6",
+        "postcss": "^8.4.39",
+        "tailwindcss": "^3.4.6"
+    }
+}
